@@ -66,6 +66,18 @@ Each website lives in:
 
 A new primary, addon or subdomain starts with a preview page (`index.html`) in that folder. Upload your own files to replace it.
 
+## Live demo
+
+Try RonBD on a demo server, no install needed:
+
+| | |
+|---|---|
+| **URL** | https://sv1.hostingbd.xyz:2083 |
+| **Username** | `demo` |
+| **Password** | `demo123456789` |
+
+This is a shared demo account. Please don't store anything private in it.
+
 ## Screenshots
 
 Taken from a throw-away demo panel with made-up data. Click a picture to see it full size.
