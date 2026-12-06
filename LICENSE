@@ -1,0 +1,41 @@
+RonBD Proprietary License
+
+Copyright (c) 2026 RonBD (github.com/rony53). All rights reserved.
+
+RonBD is distributed only as compiled, signed binary releases from
+https://github.com/rony53/ronbd-releases. The source code is private and
+confidential. No source code license is granted.
+
+1. Permission. You may download, install and run unmodified release binaries
+   of RonBD on servers that you own or administer, for your own hosting
+   business or personal use.
+
+2. Restrictions. Unless the copyright holder gives you written permission, you
+   may not: (a) modify, translate or create derivative works of RonBD;
+   (b) decompile, disassemble, reverse engineer or otherwise attempt to
+   derive the source code of RonBD, except where applicable law forbids this
+   restriction; (c) copy, sell, sublicense, rent or redistribute RonBD or any
+   part of it; (d) remove or alter any notice, signature or release key;
+   (e) use RonBD to build a competing product.
+
+3. Updates. Updates are delivered as signed releases. Installing an update
+   replaces the earlier version and is governed by the license published with
+   that update.
+
+4. Ownership. RonBD and all copies of it remain the property of the
+   copyright holder. Third-party components included in RonBD stay under
+   their own licenses.
+
+5. No warranty. RONBD IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND,
+   EXPRESS OR IMPLIED, INCLUDING MERCHANTABILITY, FITNESS FOR A PARTICULAR
+   PURPOSE AND NON-INFRINGEMENT. IN NO EVENT SHALL THE COPYRIGHT HOLDER BE
+   LIABLE FOR ANY CLAIM, DAMAGES OR OTHER LIABILITY ARISING FROM THE USE OF
+   RONBD.
+
+6. Termination. This license ends automatically if you break any of its
+   terms. You must then stop using RonBD and delete all copies.
+
+Earlier versions of RonBD that were published under the GNU Affero General
+Public License v3.0 remain available to those who received them under that
+license. This proprietary license applies to all versions published after
+this change.
